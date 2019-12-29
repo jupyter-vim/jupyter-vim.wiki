@@ -16,7 +16,7 @@ The list of jupyter kernel can be found in a [github jupyter doc](https://github
 - [Java](#Java)
 - [JavaScript](#Javascript)
 - Julia
-- [Perl (shitty/buggy)](#Perl)
+- [Perl](#Perl)
 - Python (you be installed with jupyter: jupyter is written in python)
 - [Ruby](Ruby)
 
