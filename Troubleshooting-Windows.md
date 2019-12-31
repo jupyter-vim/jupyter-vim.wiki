@@ -173,26 +173,26 @@ If you want to go further. Don't read the doc, read the code !
 
 __Type:__ `:JupyterConnect` (in Vim)
 
-<img  align="left" width=30% src="../images/windows_jupyter_1.png">
+<img  align="left" width=30% src="images/windows_jupyter_1.png">
 
 __See:__ `Connected: 2148` output
 
-<img  align="left" width=30% src="../images/windows_jupyter_2.png">
+<img  align="left" width=30% src="images/windows_jupyter_2.png">
 
 __Press:__ `g<` for more output (or `:messages`)
 
-<img  align="left" width=30% src="../images/windows_jupyter_3.png">
+<img  align="left" width=30% src="images/windows_jupyter_3.png">
 
 __Press:__ `<Enter>` (in jupyter-client). <br>
 You will not see the remote output if did not set `c.ZMQTerminalInteractiveShell.include_other_output = True` (adviced in [Readme.md](https://github.com/jupyter-vim/jupyter-vim/blob/master/README.md)) <br>
 __Type:__ `_res` -> the hostname
 
-<img  align="left" width=30% src="../images/windows_jupyter_3_cmd.png">
+<img  align="left" width=30% src="images/windows_jupyter_3_cmd.png">
 
 __Type:__ `gg,eG` or `gg,Ej,E` (in Vim) assuming `,` is your `maplocalleader`.
 __Type:__ `<Enter>` then `vim_var` (in Jupyter) and it shhould be set from jupyter-vim client
 
-<img  align="left" width=30% src="../images/windows_jupyter_4_cmd.png">
+<img  align="left" width=30% src="images/windows_jupyter_4_cmd.png">
 
 
 
