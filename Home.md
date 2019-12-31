@@ -1,6 +1,7 @@
 Welcome to the jupyter-vim wiki.
 
-You should first read the [README.md](https://github.com/jupyter-vim/jupyter-vim/blob/master/README.md) and the [:h jupyter-vim.txt](https://github.com/jupyter-vim/jupyter-vim/blob/master/doc/jupyter-vim.txt) that are on your machine too after a clone.
+You should first read the [README.md](https://github.com/jupyter-vim/jupyter-vim/blob/master/README.md) and the [:h jupyter-vim.txt](https://github.com/jupyter-vim/jupyter-vim/blob/master/doc/jupyter-vim.txt) (they are also on your machine after a clone).
+
 This is an extended documentation aimed to stay online.
 
 ## Content
