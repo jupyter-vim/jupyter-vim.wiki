@@ -171,4 +171,63 @@ If you want to go further. Don't read the doc, read the code !
 
 # Show
 
+A working section looks like:
 
+<img  align="left" width=20% src="images/windows_jupyter_1.png">
+
+__Type:__ `:JupyterConnect` (in Vim)
+
+<img  align="left" width=20% src="images/windows_jupyter_2.png">
+
+__See:__ `Connected: 2148` output
+
+<img  align="left" width=20% src="images/windows_jupyter_3.png">
+
+__Press:__ `g<` for more output (or `:messages`)
+
+<img  align="left" width=20% src="images/windows_jupyter_3_cmd.png">
+
+__Press:__ `<Enter>` (in jupyter-client). <br>
+You will not see the remote output if did not set `c.ZMQTerminalInteractiveShell.include_other_output = True` (adviced in [Readme.md](https://github.com/jupyter-vim/jupyter-vim/blob/master/README.md)) <br>
+__Type:__ `_res` -> the hostname
+
+<img  align="left" width=20% src="images/windows_jupyter_4_cmd.png">
+
+__Type:__ `gg,eG` or `gg,Ej,E` (in Vim) assuming `,` is your `maplocalleader`.
+__Type:__ `<Enter>` then `vim_var` (in Jupyter) and it shhould be set from jupyter-vim client
+
+```text
+
+Main Controls - *FIGlet and AOL Macro Fonts Supported*
+Font:
+Character Width:
+Character Height:
+Type Something 
+	
+	
+Other Stuff From patorjk.com That You Might Like:
+
+    Typing Speed Test
+    Keyboard Layout Analzyer
+    Text Color Fader
+    Snake Game
+    My Photography Site
+    Main Page
+
+patorjk.com
+
+ ___                                     _           _           _                    
+(  _`\                                  ( )_        (_ )        ( )_  _               
+| ( (_)   _     ___     __   _ __   _ _ | ,_) _   _  | |    _ _ | ,_)(_)   _     ___  
+| |  _  /'_`\ /' _ `\ /'_ `\( '__)/'_` )| |  ( ) ( ) | |  /'_` )| |  | | /'_`\ /' _ `\
+| (_( )( (_) )| ( ) |( (_) || |  ( (_| || |_ | (_) | | | ( (_| || |_ | |( (_) )| ( ) |
+(____/'`\___/'(_) (_)`\__  |(_)  `\__,_)`\__)`\___/'(___)`\__,_)`\__)(_)`\___/'(_) (_)
+                     ( )_) |                                                          
+                      \___/'                                                          
+
+```
+ 
+
+
+
+__Click__ on environment variables <br>
