@@ -77,6 +77,11 @@ __Check:__
 3. Vim can find python ? In Vim: `:py3 print('Ok up to here')` -> `OK up to here`
 4. Vim is finding the "good" python (i.e. the one with jupyter package installed) ? In Vim: `:py3 import sys; print(sys.prefix)` -> `C:\Users\tin\Program\Anaconda` (i.e. my `python_path`)
 
+As example, this Vim `:version`: see the __64-bit__ (I'm not insisting ...) and the __python3/dyn__
+<p align="center">
+  <img width="460" src="images/windows_vim_1.png">
+</p>
+
 
 # Install latest jupyter-console
 
