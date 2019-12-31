@@ -9,6 +9,7 @@ That way, you can see which component is failing: (Python | Vim | Vim-python | V
 - [Install latest jupyter-console](#Install-latest-jupyter-console)
 - [Install latest jupyter-vim](#Install-latest-jupyter-vim)
 - [Connect](#Connect)
+- [Show](#Show)
 
 
 # Install Python (3) (64 bits)
@@ -165,4 +166,9 @@ If you are curious: `type kernel-12474.json` (type is the windows `cat`):
 Then you can understand that `jupyter-vim` needs this file to find the kernel sockets (here especially the one called `io_pub` located at `127.0.0.1:51879`. You got it ? It is on __MY__ machine (hence the `127.0.0.1` for the `ip`). You can connect to this kernel with multiple client (jupyter-vim, jupyter-notebook or 10 instances of jupyter-console which would be really useless).
 
 If you want to go further. Don't read the doc, read the code !
+
+<hr width="100%">
+
+# Show
+
 
