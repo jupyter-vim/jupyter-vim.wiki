@@ -6,3 +6,5 @@ This is an extended documentation aimed to stay online.
 ## Content
 
 - [Supported kernel languages](Supported-kernel-languages)
+- [Troubleshooting Windows](Troubleshooting-Windows)
+- [Troubleshooting Unix](Troubleshooting-Unix)
