@@ -20,21 +20,48 @@ __Important:__ Install the __64 bits__ version (with `amd64` in filename)
 3. Some `python-3.7.6-amd64.exe` on your computer ? Double-click on it, follow instructions and install it in your desired folder. We will call it `python_folder`. In this examples: `python_path` = `C:\Users\tin\Program\Anaconda`. You can install it wherever you want as long as it has the executable permissions
 4. In the installation process (or after) add `python_folder` to `PATH` and `PYTHON_HOME` environment variable.
 
-__CHECK:__
-1. Check Environment variables
+
+## Python: Check Environment variables
 <img  align="left" width=20% src="images/windows_python_1.png">
 
-__Press__ `Win-S` (Searh) + `path` <br>
+__Open__ config: `Win-S` (Searh) + `path` <br>
 __Click__ on edit system environment variables <br>
-__Click__ on environment variables <br>
+
 <img  align="left" width=20% src="images/windows_python_2.png">
 
+__Click__ on environment variables <br>
 
 <img  align="right" width=50% src="images/windows_python_3.png">
 
 __Admire__ that `PYTHONHOME` is set to `python_dir` <br>
 __Admire__ that `PATH` contains `python_dir` <br>
 __Cry__ otherwise (or set those)
+
+<hr width="100%">
+
+
+## Python: DoubleCheck Environment variables
+
+<img  align="left" width=20% src="images/windows_cmd_1.png">
+
+__Launch:__ cmd: `Win+R` (Run) + `cmd` + Enter <br>
+
+<img  align="left" width=30% src="images/windows_python_5.png">
+
+__Find:__ python executable: `where python` -> `ptyhon_dir` <br>
+__Find:__ jupyter-console executable: `where jupyter-console` -> some dir in `python_dir` __AND__ in `PATH`  <br>
+
+<img  align="left" width=40% src="images/windows_python_6.png">
+
+__Execute:__ `jupyter-console --kernel python` <br>
+__Get:__ python executable path (for the third time) and arhitecture (should be 64 bit):
+```python
+import sys
+sys.version
+sys.executable
+```
+
+<hr width="100%">
 
 
 # Install Vim (64 bits)
