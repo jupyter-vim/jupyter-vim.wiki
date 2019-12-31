@@ -22,37 +22,37 @@ __Important:__ Install the __64 bits__ version (with `amd64` in filename)
 4. In the installation process (or after) add `python_folder` to `PATH` and `PYTHON_HOME` environment variable.
 
 
-## Python: Check Environment variables
-<img  align="left" width=20% src="images/windows_python_1.png">
+__Check:__ Environment variables
 
 __Open__ config: `Win-S` (Searh) + `path` <br>
 __Click__ on edit system environment variables <br>
 
-<img  align="left" width=20% src="images/windows_python_2.png">
+<img  align="left" width=20% src="images/windows_python_1.png">
 
 __Click__ on environment variables <br>
 
-<img  align="right" width=50% src="images/windows_python_3.png">
+<img  align="left" width=20% src="images/windows_python_2.png">
 
 __Admire__ that `PYTHONHOME` is set to `python_dir` <br>
 __Admire__ that `PATH` contains `python_dir` <br>
 __Cry__ otherwise (or set those)
 
+<img  align="right" width=50% src="images/windows_python_3.png">
+
+
 <hr width="100%">
 
 
-## Python: DoubleCheck Environment variables
-
-<img  align="left" width=20% src="images/windows_cmd_1.png">
+__DoubleCheck:__ Environment variables
 
 __Launch:__ cmd: `Win+R` (Run) + `cmd` + Enter <br>
 
-<img  align="left" width=30% src="images/windows_python_5.png">
+<img  align="left" width=20% src="images/windows_cmd_1.png">
 
 __Find:__ python executable: `where python` -> `ptyhon_dir` <br>
 __Find:__ jupyter-console executable: `where jupyter-console` -> some dir in `python_dir` __AND__ in `PATH`  <br>
 
-<img  align="left" width=40% src="images/windows_python_6.png">
+<img  align="left" width=30% src="images/windows_python_5.png">
 
 __Execute:__ `jupyter-console --kernel python` <br>
 __Get:__ python executable path (for the third time) and arhitecture (should be 64 bit):
@@ -61,6 +61,10 @@ import sys
 sys.version
 sys.executable
 ```
+
+<img  align="left" width=40% src="images/windows_python_6.png">
+
+
 
 <hr width="100%">
 
