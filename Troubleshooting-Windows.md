@@ -22,7 +22,7 @@ __Important:__ Install the __64 bits__ version (with `amd64` in filename)
 
 __CHECK:__
 1. Check Environment variables
-<img  align="left" width=20% src="../images/windows_python_1.png">
+<img  align="left" width=20% src="images/windows_python_1.png">
 
 __Press__ `Win-S` (Searh) + `path` <br>
 __Click__ on edit system environment variables <br>
