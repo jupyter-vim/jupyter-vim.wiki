@@ -22,10 +22,19 @@ __Important:__ Install the __64 bits__ version (with `amd64` in filename)
 
 __CHECK:__
 1. Check Environment variables
+<img  align="left" width=20% src="../images/windows_python_1.png">
+
+__Press__ `Win-S` (Searh) + `path` <br>
+__Click__ on edit system environment variables <br>
+__Click__ on environment variables <br>
+<img  align="left" width=20% src="images/windows_python_2.png">
 
 
+<img  align="right" width=50% src="images/windows_python_3.png">
 
-
+__Admire__ that `PYTHONHOME` is set to `python_dir` <br>
+__Admire__ that `PATH` contains `python_dir` <br>
+__Cry__ otherwise (or set those)
 
 
 # Install Vim (64 bits)
