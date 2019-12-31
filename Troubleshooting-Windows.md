@@ -82,6 +82,7 @@ As example, this Vim `:version`: see the __64-bit__ (I'm not insisting ...) and 
   <img width="460" src="images/windows_vim_1.png">
 </p>
 
+<hr width="100%">
 
 # Install latest jupyter-console
 
@@ -92,6 +93,8 @@ pip install jupyter-console
 
 __Check:__ In console (`Win-R + cmd + Enter`): `jupyter console --kernel python`
 
+<hr width="100%">
+
 # Install latest jupyter-vim
 
 More details on [Readme.md](https://github.com/jupyter-vim/jupyter-vim/blob/master/README.md), but basically:
@@ -101,6 +104,8 @@ git clone --depth 1 https://github.com/jupyter-vim/jupyter-vim.git %USERPROFILE%
 ```
 
 __Check:__ In Vim: `:echo g:loaded_jupyter_vim` -> 1
+
+<hr width="100%">
 
 # Connect
 
