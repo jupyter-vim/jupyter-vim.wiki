@@ -1,3 +1,6 @@
+It should be easy on Unix, isn't it ?
+
+
 ## Contents
 
 - [Install Python (3) (64 bits)](#Install-Python-3-64-bits)
