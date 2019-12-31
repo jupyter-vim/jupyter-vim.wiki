@@ -48,7 +48,7 @@ __Check:__ In console (`Win-R + cmd + Enter`): `jupyter console --kernel python`
 
 # Install latest jupyter-vim
 
-More on current project [Readme.md](https://github.com/jupyter-vim/jupyter-vim/blob/master/README.md), but basically:
+More details on [Readme.md](https://github.com/jupyter-vim/jupyter-vim/blob/master/README.md), but basically:
 ```
 mkdir -p %USERPROFILE%\vimfiles\pack\git-plugins\start
 git clone --depth 1 https://github.com/jupyter-vim/jupyter-vim.git %USERPROFILE%\vimfiles\pack\git-plugins\start\jupyter-vim
