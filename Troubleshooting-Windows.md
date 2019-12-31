@@ -20,7 +20,12 @@ __Important:__ Install the __64 bits__ version (with `amd64` in filename)
 3. Some `python-3.7.6-amd64.exe` on your computer ? Double-click on it, follow instructions and install it in your desired folder. We will call it `python_folder`. In this examples: `python_path` = `C:\Users\tin\Program\Anaconda`. You can install it wherever you want as long as it has the executable permissions
 4. In the installation process (or after) add `python_folder` to `PATH` and `PYTHON_HOME` environment variable.
 
-__CHECK:__ TODO Images
+__CHECK:__
+1. Check Environment variables
+
+
+
+
 
 
 # Install Vim (64 bits)
