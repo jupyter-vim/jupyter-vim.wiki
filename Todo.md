@@ -1,6 +1,6 @@
 List of things TODO: Do not forget to remove them when done !
 
-* Write a contribution and pin it
+* Write a contributing guide and pin it
 
 * implement timers with channels
   * So echo message when connected can get as fast as possible
